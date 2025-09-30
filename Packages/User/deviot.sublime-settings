@@ -1,0 +1,5 @@
+{
+	"compile_lang": false,
+	"lang_id": "en",
+	"port_id": "/dev/ttyACM0",
+}

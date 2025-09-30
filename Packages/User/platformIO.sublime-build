@@ -1,0 +1,15 @@
+{
+    "cmd": ["platformio", "-f", "-c", "sublimetext", "run"],
+    "working_dir": "${project_path:${folder}}",
+    "variants":
+    [
+        {
+            "name": "Clean",
+            "cmd": ["platformio", "-f", "-c", "sublimetext", "run", "--target", "clean"]
+        },
+        {
+            "name": "Upload",
+            "cmd": ["platformio", "-f", "-c", "sublimetext", "run", "--target", "upload"]
+        }
+    ]
+}
